@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5ea621551288f9b92267404b9a70985e",
+    "content-hash": "0d9f4578e26c0561dba18a229d230d97",
     "packages": [
         {
             "name": "defuse/php-encryption",
@@ -2100,16 +2100,16 @@
         },
         {
             "name": "novosga/reports-bundle",
-            "version": "v2.3.0",
+            "version": "v2.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/novosga/reports-bundle.git",
-                "reference": "04cb6de1c8480e01656a8a7ecd95c88b8cd5d034"
+                "reference": "d8f3963dc8b8b872921b74075e6fe6e0cb97bb26"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/novosga/reports-bundle/zipball/04cb6de1c8480e01656a8a7ecd95c88b8cd5d034",
-                "reference": "04cb6de1c8480e01656a8a7ecd95c88b8cd5d034",
+                "url": "https://api.github.com/repos/novosga/reports-bundle/zipball/d8f3963dc8b8b872921b74075e6fe6e0cb97bb26",
+                "reference": "d8f3963dc8b8b872921b74075e6fe6e0cb97bb26",
                 "shasum": ""
             },
             "require": {
@@ -2132,7 +2132,7 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "2.3-dev"
+                    "dev-master": "2.4-dev"
                 }
             },
             "autoload": {
@@ -2146,9 +2146,9 @@
             ],
             "support": {
                 "issues": "https://github.com/novosga/reports-bundle/issues",
-                "source": "https://github.com/novosga/reports-bundle/tree/v2.3.0"
+                "source": "https://github.com/novosga/reports-bundle/tree/v2.3.1"
             },
-            "time": "2026-08-18T12:25:56+00:00"
+            "time": "2026-12-21T20:08:56+00:00"
         },
         {
             "name": "novosga/scheduling-bundle",
