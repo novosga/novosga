@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.3.5](https://github.com/novosga/novosga/compare/v2.3.4...v2.3.5) (2026-12-21)
+
+
+### Bug Fixes
+
+* deleting a Local always throws a DQL semantical error ([#542](https://github.com/novosga/novosga/issues/542)) ([d70d522](https://github.com/novosga/novosga/commit/d70d5227e7e1e81cb9c5b9a7de7c7ddb115b626c))
+* **reports:** volta a exibir as senhas canceladas no relatório ([b2564cc](https://github.com/novosga/novosga/commit/b2564cc5a28421f489d4f6451807499d8ed6a5a9))
+
 ## [2.3.4](https://github.com/novosga/novosga/compare/v2.3.3...v2.3.4) (2026-10-22)
 
 
